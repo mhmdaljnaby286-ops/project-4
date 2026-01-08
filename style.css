@@ -1,0 +1,21 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+.A{    
+display: grid;
+grid-template-columns: repeat(3,1fr);
+width: 500px;
+height: 358px;
+margin-left: 400px;
+margin-top: 20px;
+column-gap: 10px;
+row-gap: 10px;
+}
+.A-1{
+background-color: #8f8f8fd9;
+
+}
